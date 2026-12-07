@@ -1,7 +1,7 @@
 {
   "report_schema_version": "2.0",
   "scan_id": 13,
-  "generated_at": "2026-12-07T04:15:28.758874+00:00",
+  "generated_at": "2026-12-07T05:00:29.754284+00:00",
   "data_collected_at": "2026-11-01T13:58:16.470408+00:00",
   "source_attribution": "© OpenStreetMap contributors — ODbL; public business pages; Wikidata (CC0)",
   "inspection_summary": {
@@ -27516,5 +27516,5 @@
   ],
   "notice": "An undetected feature is not a verified deficiency.",
   "attribution": "© OpenStreetMap contributors — ODbL",
-  "mirror_published_at": "2026-12-07T04:15:28.771398+00:00"
+  "mirror_published_at": "2026-12-07T05:00:29.766346+00:00"
 }
