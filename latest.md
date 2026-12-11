@@ -1,7 +1,7 @@
 # Local Business Intelligence — latest report
 
 Schema: 2.0; scan: 13
-Report generated (UTC): 2026-12-11T10:43:58.759394+00:00
+Report generated (UTC): 2026-12-11T10:59:06.160156+00:00
 Data collection completed (UTC): 2026-11-01T13:58:16.470408+00:00
 Data: © OpenStreetMap contributors (ODbL) — https://www.openstreetmap.org/copyright
 **Caution:** An undetected feature is not a verified deficiency. Scores are not buying probabilities.
